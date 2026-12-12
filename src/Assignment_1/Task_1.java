@@ -35,14 +35,17 @@ public class Task_1 {
         System.out.println("Total number of course registration records: " + course.size());
 
         System.out.print("Please enter a course code to check: ");
-        String courseName = input.nextLine();
+        String courseName = input.nextLine().toUpperCase();
 
         if(course.contains(courseName)){
             System.out.println("The course exists in the registration records.");
         }else{
-            System.out.println("The course does not exists in the registration records.");
+            System.out.println("The course does not exist in the registration records.");
         }
 
         System.out.println("The registered course in index position 10 is: " + course.get(10));
+
+        System.out.println("\nPress Enter to return to Main Menu");
+        input.nextLine();
     }
 }

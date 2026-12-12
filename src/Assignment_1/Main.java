@@ -35,8 +35,15 @@ public class Main {
             System.out.println("==========================================");
 
             System.out.print("Enter your choice: ");
-            choice = input.nextInt();
-            input.nextLine();
+
+            if (input.hasNextInt()) {
+                choice = input.nextInt();
+                input.nextLine();
+            } else {
+                System.out.println("Invalid input. Please enter a number.");
+                input.nextLine();
+                choice = -1;
+            }
 
             switch (choice) {
 
@@ -56,13 +63,13 @@ public class Main {
 
                 case 4:
                     System.out.println("\nProcessing registration requests...");
-                    Task_4.run(registrationQueue);
+                    Task_4.run(registrationQueue, input);
                     break;
 
                 case 5:
                     System.out.println("\nAnalysing student registration records...");
                     System.out.println("Using the shared data from Task 3.");
-                    Task_5.run(registeredCourse);
+                    Task_5.run(registeredCourse, input);
                     break;
 
                 case 0:

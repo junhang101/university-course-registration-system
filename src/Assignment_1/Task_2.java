@@ -27,10 +27,12 @@ public class Task_2 {
 
         System.out.println("Now we are trying to add a course that already exists!");
         System.out.println("Now we are trying to add STIWK3014.");
-        System.out.println("The system now showing: " + courseCode.add("STIWK3014"));
+        boolean added = courseCode.add("STIWK3014");
+
+        System.out.println("Was the course added successfully? " + added);
 
         System.out.print("Please enter a course code to check whether exists: ");
-        String code = input.nextLine();
+        String code = input.nextLine().toUpperCase();
 
         if (courseCode.contains(code)) {
             System.out.println(code + " exists in the Set.");
@@ -44,5 +46,8 @@ public class Task_2 {
 
         System.out.println(courseCode);
         System.out.println("Total course codes: " + courseCode.size());
+
+        System.out.println("\nPress Enter to return to Main Menu");
+        input.nextLine();
     }
 }

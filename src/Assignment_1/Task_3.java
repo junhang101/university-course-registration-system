@@ -9,29 +9,18 @@ public class Task_3 {
     public static void initializeRecords(ConcurrentHashMap<String, String> registeredCourse){
         Random rand = new Random();
 
-        for(int i = 0; i < 50; i++) {
-            int randomNum = rand.nextInt(6) + 1;
-            String code;
-            switch(randomNum) {
-                case 1:
-                    code = "STIWK3014";
-                    break;
-                case 2:
-                    code = "STIWK3015";
-                    break;
-                case 3:
-                    code = "STIWK3016";
-                    break;
-                case 4:
-                    code = "STIWK3017";
-                    break;
-                case 5:
-                    code = "STIWK3018";
-                    break;
-                default:
-                    code = "STIWK3019";
-                    break;
-            }
+        String[] courseCodes = {
+                "STIWK3014",
+                "STIWK3015",
+                "STIWK3016",
+                "STIWK3017",
+                "STIWK3018",
+                "STIWK3019"
+        };
+
+        for (int i = 0; i < 50; i++) {
+            String code = courseCodes[rand.nextInt(courseCodes.length)];
+
             int number = 305762;
             registeredCourse.put(Integer.toString(number + i), code);
         }
@@ -54,13 +43,20 @@ public class Task_3 {
             char answer = input.next().charAt(0);
             input.nextLine();
 
-            if (answer == 'y') {
+            if (Character.toLowerCase(answer) == 'y') {
                 System.out.print("Please enter the new registered course: ");
                 String newCourse = input.nextLine();
 
-                registeredCourse.replace(matricNumber, newCourse);
+                if (newCourse.matches("STIWK301[4-9]")) {
 
-                System.out.println("The course for " + matricNumber + " has been updated to " + registeredCourse.get(matricNumber));
+                    registeredCourse.replace(matricNumber, newCourse);
+
+                    System.out.println("The course for " + matricNumber
+                            + " has been updated to " + registeredCourse.get(matricNumber));
+
+                } else {
+                    System.out.println("Invalid course code. Please enter STIWK3014 to STIWK3019.");
+                }
             }
         } else {
             System.out.println("The matric number " + matricNumber + " does not exist.");
@@ -71,7 +67,7 @@ public class Task_3 {
         char answer2 = input.next().charAt(0);
         input.nextLine();
 
-        if (answer2 == 'y') {
+        if (Character.toLowerCase(answer2) == 'y') {
             System.out.print("Please enter the student matric number: ");
             String matricNumber2 = input.nextLine();
 
@@ -83,9 +79,12 @@ public class Task_3 {
             }
         }
 
-        System.out.println(registeredCourse);
-        System.out.println("All registered course codes:");
-        System.out.println(registeredCourse.values());
-        System.out.println(registeredCourse.size());
+        System.out.println("\n========== UPDATED REGISTRATION RECORDS ==========");
+        System.out.println("All student registrations: " + registeredCourse);
+        System.out.println("All registered course codes: " + registeredCourse.values());
+        System.out.println("Total student registrations: " + registeredCourse.size());
+
+        System.out.println("\nPress Enter to return to Main Menu");
+        input.nextLine();
     }
 }
