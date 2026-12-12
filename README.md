@@ -1,4 +1,3 @@
-
 # University Course Registration System
 
 ## Individual Assignment 1 – Real-Time Programming
@@ -10,6 +9,8 @@ A Java-based console application developed to demonstrate the use of **Java Conc
 The University Course Registration System demonstrates how concurrent collections can be used to manage student registration records and course information safely and efficiently.
 
 The application integrates five programming tasks into one menu-driven console system. Each task demonstrates a different concurrent collection or parallel processing technique provided by the Java Collections Framework and Stream API.
+
+This repository also includes the assignment answer sheet in PDF format, which documents the individual task implementations and their corresponding explanations.
 
 ## 2. Objectives
 
@@ -36,6 +37,9 @@ The objectives of this assignment are to:
 
 ```text
 Individual_Assignment_1_REAL-TIME PROGRAMMING/
+│
+├── documents/
+│   └── Answer_Sheet.pdf
 │
 ├── src/
 │   └── Assignment_1/
@@ -158,7 +162,21 @@ The application provides the following menu:
 
 Each menu option invokes its corresponding task class.
 
-## 7. How to Run the Application
+## 7. Assignment Answer Sheet (PDF)
+
+The repository includes the assignment answer sheet in PDF format for reference.
+
+The answer sheet contains the individual task implementations, code explanations, and relevant demonstrations for the five assignment requirements.
+
+**To access the answer sheet:**
+
+1. Open the `documents` folder in this GitHub repository.
+2. Select `Answer_Sheet.pdf`.
+3. Click **View raw** or **Download** to view or save the PDF.
+
+**Note:** The answer sheet presents the individual task implementations for the assignment questions, while the Java source code in `src/Assignment_1/` contains the integrated version of the complete application.
+
+## 8. How to Run the Application
 
 1. Clone or download this GitHub repository.
 2. Open IntelliJ IDEA.
@@ -168,7 +186,7 @@ Each menu option invokes its corresponding task class.
 6. Run the `main()` method.
 7. Select an option from the console menu to execute the corresponding task.
 
-## 8. GitHub Repository
+## 9. GitHub Repository
 
 **Repository:** University Course Registration System
 
@@ -176,7 +194,7 @@ Each menu option invokes its corresponding task class.
 
 https://github.com/junhang101/university-course-registration-system
 
-## 9. Conclusion
+## 10. Conclusion
 
 This assignment demonstrates the practical implementation of Java concurrent collections and parallel streams in a university course registration scenario.
 
