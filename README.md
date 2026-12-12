@@ -174,6 +174,10 @@ The answer sheet contains the individual task implementations, code explanations
 2. Select `Answer_Sheet.pdf`.
 3. Click **View raw** or **Download** to view or save the PDF.
 
+## 📄 Assignment Answer Sheet
+
+**[View Assignment Answer Sheet (PDF)](documents/Answer_Sheet.pdf)**
+
 **Note:** The answer sheet presents the individual task implementations for the assignment questions, while the Java source code in `src/Assignment_1/` contains the integrated version of the complete application.
 
 ## 8. How to Run the Application
