@@ -176,7 +176,7 @@ The answer sheet contains the individual task implementations, code explanations
 
 ## 📄 Assignment Answer Sheet
 
-**[View Assignment Answer Sheet (PDF)](documents/Answer_Sheet.pdf)**
+**[View Assignment Answer Sheet (PDF)](documents/STIWK3014_REAL-TIME_PROGRAMMING_ASSIGNMENT_1_YAP_JUN_HANG_305763.pdf)**
 
 **Note:** The answer sheet presents the individual task implementations for the assignment questions, while the Java source code in `src/Assignment_1/` contains the integrated version of the complete application.
 
