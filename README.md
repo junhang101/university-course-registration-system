@@ -1,5 +1,5 @@
 # University Course Registration System
-NAME: YAP JUN HANG
+NAME: YAP JUN HANG  
 MATRIC NUMBER: 305763
 
 ## Individual Assignment 1 – Real-Time Programming
